@@ -1,0 +1,31 @@
+# Dependencies & environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets & local state
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+
+# Build & large binaries
+dist/
+build/
+out/
+*.onnx
+*.mp4
+*.mov
+*.wav
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
